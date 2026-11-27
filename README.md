@@ -48,7 +48,6 @@ La commande renvoie `200 join OK`. Le réseau est ensuite visible avec :
 sudo zerotier-cli listnetworks
 ```
 
-![Installation de ZeroTier](images/01-zerotier-install.png)
 
 Chaque machine reçoit alors une adresse sur l'interface ZeroTier. Nous l'avons relevée avec :
 
@@ -56,7 +55,6 @@ Chaque machine reçoit alors une adresse sur l'interface ZeroTier. Nous l'avons 
 ip a
 ```
 
-![Adresse IP ZeroTier du client](images/02-ip-a-client.png)
 
 ## 4. Installation du serveur SSH
 
@@ -92,7 +90,6 @@ ping 10.191.196.180
 
 Les deux machines se joignent à travers ZeroTier.
 
-![Ping entre les deux machines](images/04-ping.png)
 
 ## 6. Première connexion SSH (avec mot de passe)
 
